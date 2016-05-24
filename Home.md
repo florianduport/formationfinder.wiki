@@ -8,5 +8,5 @@ Here you'll find all the information regarding the project. Please feel free to 
 + [[Milestones|milestones]]
 + [[Technical conception|technicalconception]]
 
-Every reunion should be logged in the Meeting Summary using the defined template.
+Every meeting should be logged in the Meeting Summary using the defined template.
 + [[Meetings summary|meetings]]
