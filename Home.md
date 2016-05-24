@@ -1,6 +1,6 @@
 Welcome to the formationfinder wiki!
 
-Here you'll find all the information regarding the project.
+Here you'll find all the information regarding the project. Please feel free to edit and add some content to the wiki. 
 
 + [[Stakeholders|stakeholders]]
 + [[Project description|description]]
