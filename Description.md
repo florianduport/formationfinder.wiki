@@ -23,7 +23,12 @@ The search part should present the results on a map like moderns website as Airb
 
 Once the client has found a formation that suits him, he should be able to make his reservation and pay online. The money will be managed by the tool Mangopay in which each formation center will have a wallet. We will take a percentage on each reservation.
 
+When a client makes a reservation, he should provide all his contact information and driver licence information. It's not necessary to create an account. The reason is a driver can only take 1 formation max per year. 
+
 The website should also display some descriptive information and a contact form. The website should seem trustful.
+
+
+# The formation center backoffice
 
 
 
