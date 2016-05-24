@@ -6,7 +6,7 @@ Here you'll find all the information regarding the project. Please feel free to 
 + [[Project description|description]]
 + [[Project scope|scope]]
 + [[Milestones|milestones]]
-+ [[Technical conception|technicalconception]]
++ [[Technical conception|Technical-Conception]]
 
 Every meeting should be logged in the Meeting Summary using the defined template.
 + [[Meetings summary|meetings]]
