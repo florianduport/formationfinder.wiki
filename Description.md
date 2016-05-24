@@ -30,7 +30,30 @@ The website should also display some descriptive information and a contact form.
 
 # The formation center backoffice
 
+The goal of this backoffice is double : 
++ First, it should makes it possible for formation centers to create locations and formations plannings so clients can make a reservation
++ Second, it should provide a day to day tool for them to manage their resources (psychologists, BAFM/BAFCRI) and more globally almost everything in their business.
 
+The formations centers will have a generic login and might be created only by administrators at first. Once on the backoffice, the formation center manager can create operators logins who should be able to connect to the backoffice as well.
+
+A formation center should be able to manage : 
++ His operators (for backoffice access purpose / login)
++ His formations (plan a new formation, edit a formation or delete one)
++ His locations (a formation center may have different addresses)
++ His human resources
++ His bills (we will provide a bill for all the amount we took as a percentage / one bill per month).
+
+
+# Admin platform
+
+The goal of the admin platform is to provide a few tools to manage the whole service. 
+
+We should be able to create formation centers and their associated logins. 
+
+We should be able to access the service KPIs (to be defined) and the website analytics statistics (probably with Google Analytics).
+
+ 
+ 
 
 
 
