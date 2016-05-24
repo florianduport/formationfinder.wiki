@@ -15,6 +15,15 @@ The goal of the project is to create 3 products :
 
 There's already some concurrency on the market. Our goal is to provide a better tool for both clients and formation centers. It will also have to be efficient on it's natural SEO to get on top of Google results.
 
+# The website
+
+The website is the landing platform for all the clients that are looking for a formation. The website should be clear and efficient. 
+
+The search part should present the results on a map like moderns website as Airbnb. The main criteria for the client is the location, the date and the formation price.
+
+Once the client has found a formation that suits him, he should be able to make his reservation and pay online. The money will be managed by the tool Mangopay in which each formation center will have a wallet. We will take a percentage on each reservation.
+
+The website should also display some descriptive information and a contact form. The website should seem trustful.
 
 
 
