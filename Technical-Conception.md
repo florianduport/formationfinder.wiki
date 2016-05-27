@@ -15,6 +15,20 @@ The front container uses a Nginx server to expose an Angular (client side) appli
 
 The application uses Grunt to detect all the modifications you do on files in the /front/src/app folder and publish it to the /front/src/dist folder which is exposed by Nginx.
 
+The Angular Application will use the routing module of angular to handle a multiple pages website.
+
+https://docs.angularjs.org/tutorial/step_09
+
+The Angular Application will use the REST API exposed by Sails.
+
+https://docs.angularjs.org/tutorial/step_13
+
 # DB container
 
 The db container hosts a MongoDB database, you can connect to it using any tool like Robomongo
+
+# I18N
+
+We will be using the I18N module in AngularJS to manage multilanguage. @florianduport will be providing the french translation.
+
+https://docs.angularjs.org/guide/i18n
