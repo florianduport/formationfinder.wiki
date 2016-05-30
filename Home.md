@@ -7,6 +7,7 @@ Here you'll find all the information regarding the project. Please feel free to 
 + [[Project scope|scope]]
 + [[Milestones|milestones]]
 + [[Technical conception|Technical-Conception]]
++ [[Competitro analysis|Competitor-Analysis]]
 
 Every meeting should be logged in the Meeting Summary using the defined template.
 + [[Meetings summary|meetings]]
