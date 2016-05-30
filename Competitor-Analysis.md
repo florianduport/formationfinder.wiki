@@ -6,7 +6,7 @@ Here's some screens of the main competitor of our future website. Its name is "P
 
 Here's some screens of the front website of permisapoints.fr. 
 
-![](https://googledrive.com/host/0B4L3SRpesyLiV0l4bHRvdDh4SGc/Screenshot from 2016-05-30 19-16-41.png)
+![](https://googledrive.com/host/0B4L3SRpesyLiV0l4bHRvdDh4SGc/Screenshot%20from%202016-05-30%2019-16-41.png)
 
 ![](https://drive.google.com/open?id=0B4L3SRpesyLiWUk1MEV4bmhUbGM)
 
