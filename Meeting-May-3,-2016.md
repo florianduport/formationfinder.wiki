@@ -11,7 +11,7 @@ View necesaries change  relationed with Floria´n response.
 Asigned work for other User stories.
 
 ## Actors 
-Jolber.
+Jorbel.
 Dionis,
 Kindelan,
 Pitterson
