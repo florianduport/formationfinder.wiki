@@ -1,4 +1,4 @@
-# Meeting 3/6/2016
+# Meeting May 3, 2016
 
 ## Subject 
 
@@ -31,7 +31,7 @@ Kindelan study and learn about Google Maps API and show examples
 In next meeting we integrated User Interfaces relationed with User Stories 1,2,3 whit system web services.
 Pitterson work in Data Base and sails API propsed by Floriand.
 
-Speak about how text with Mocha framework.
+Speak about how test with Mocha framework.
 
 Re-think User Stories 4 and 5.
 
