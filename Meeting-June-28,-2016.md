@@ -15,7 +15,9 @@ Integrations and review of the functions performed .
 ## Actors
 
 Pitterson
+
 Dionis
+
 Jorbel
 ## Content of the meeting
 Jorbel reviewed the functionality created by Dionis and Piterson.
