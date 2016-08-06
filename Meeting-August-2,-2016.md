@@ -1,4 +1,4 @@
-# Meeting  August2, 2016 
+# Meeting  August 2, 2016 
 
 ## Usert story implementation review
 
