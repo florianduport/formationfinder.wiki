@@ -20,7 +20,7 @@ Jorbel
 
 ## Content of the meeting
 
-Jorbel gave software and showed how to connect to Mangopay .
+Jorbel gave software and showed how to connect to open VPN.
 
 Pitterson study in business relationships with Bill .
 
